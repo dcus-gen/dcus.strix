@@ -1,0 +1,96 @@
+{
+    "aimbot": {
+        "FOVradius": 157.52688598632813,
+        "enabled": true,
+        "fovAutoRotate": true,
+        "fovColor": [
+            1.0,
+            0.5176470875740051,
+            0.8274509906768799,
+            0.8509804010391235
+        ],
+        "fovEnabled": true,
+        "fovFilled": true,
+        "fovGradient": true,
+        "fovGradientRotate": true,
+        "fovSpeed": 1.0,
+        "key": 70,
+        "lockPart": "Head",
+        "predictionEnabled": false,
+        "predictionX": 10.0,
+        "predictionY": 10.0,
+        "stickyAim": true,
+        "strenght": 0.4801117181777954
+    },
+    "esp": {
+        "autoRotate": true,
+        "color": [
+            1.0,
+            0.5176470875740051,
+            0.8274509906768799,
+            0.8509804010391235
+        ],
+        "distOffset": [
+            0.0,
+            0.0
+        ],
+        "distance": 0,
+        "enabled": true,
+        "filled": true,
+        "gradient": true,
+        "gradientRotate": true,
+        "gradientSpeed": 2.0,
+        "healthOffset": [
+            0.0,
+            0.0
+        ],
+        "ignoreDead": true,
+        "nameOffset": [
+            0.0,
+            0.0
+        ],
+        "showDistance": true,
+        "showHealth": true,
+        "showName": true,
+        "type": "Square"
+    },
+    "misc": {
+        "fly": false,
+        "flyKey": 0,
+        "flyKeyToggled": false,
+        "jumpPowerSet": 312,
+        "mainLoopDelay": 1,
+        "noclip": false,
+        "rbxWindowNeedsSelected": false,
+        "streamproof": false,
+        "walkSpeedSet": 16
+    },
+    "silentAim": {
+        "FOVradius": 500.0,
+        "enabled": false,
+        "lockPart": "Torso"
+    },
+    "tracers": {
+        "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+        ],
+        "enabled": true,
+        "type": "Mouse"
+    },
+    "triggerbot": {
+        "detectionRadius": 20.0,
+        "enabled": false,
+        "indicateClick": false,
+        "key": 0,
+        "triggerPart": "Torso"
+    },
+    "whitelist": {
+        "ignoreAimbot": false,
+        "ignoreESP": false,
+        "ignoreTriggerbot": false,
+        "players": []
+    }
+}

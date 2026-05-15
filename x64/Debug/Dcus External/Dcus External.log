@@ -1,0 +1,12 @@
+﻿  main.cpp
+C:\Users\ronix\Downloads\dcus.pro\dcus - external\main.cpp(3244,9): error C2065: 'torso': 定義されていない識別子です。
+C:\Users\ronix\Downloads\dcus.pro\dcus - external\main.cpp(3264,11): error C2374: 'dist': 再定義されています。2 回以上初期化されています。
+      C:\Users\ronix\Downloads\dcus.pro\dcus - external\main.cpp(3236,11):
+      'dist' の宣言を確認してください
+  
+C:\Users\ronix\Downloads\dcus.pro\dcus - external\main.cpp(3264,11): error C2086: 'float dist': 再定義されました。
+      C:\Users\ronix\Downloads\dcus.pro\dcus - external\main.cpp(3236,11):
+      'dist' の宣言を確認してください
+  
+C:\Users\ronix\Downloads\dcus.pro\dcus - external\main.cpp(3322,10): error C2065: 'torso': 定義されていない識別子です。
+C:\Users\ronix\Downloads\dcus.pro\dcus - external\main.cpp(3324,18): error C2065: 'torso': 定義されていない識別子です。
